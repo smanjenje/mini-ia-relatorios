@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini IA — Análise de Relatórios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">ANÁLISE INTELIGENTE</p>
+        <h1>Mini IA de Relatórios</h1>
+      </div>
+      <button id="themeToggle" class="icon-button" type="button" aria-label="Alternar tema">☀</button>
+    </header>
+
+    <section class="card upload-card">
+      <div class="dropzone" id="dropzone">
+        <input id="fileInput" type="file" accept=".csv,text/csv">
+        <div class="upload-icon">↑</div>
+        <strong>Arraste seu relatório CSV</strong>
+        <span>ou clique para selecionar um arquivo</span>
+      </div>
+      <div class="actions">
+        <button id="exampleButton" class="button secondary" type="button">Usar CSV de exemplo</button>
+        <button id="analyzeButton" class="button primary" type="button" disabled>Analisar relatório</button>
+      </div>
+    </section>
+
+    <section id="status" class="status hidden" aria-live="polite"></section>
+
+    <section id="results" class="results hidden">
+      <div class="kpi-grid" id="kpis"></div>
+
+      <div class="card">
+        <div class="card-title"><h2>Resumo executivo</h2><span id="dataQuality" class="badge"></span></div>
+        <p id="summary"></p>
+      </div>
+
+      <div class="grid-two">
+        <div class="card">
+          <h2>Colunas numéricas</h2>
+          <div id="numericAnalysis" class="analysis-list"></div>
+        </div>
+        <div class="card">
+          <h2>Pontos de atenção</h2>
+          <div id="insights" class="insights"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Prévia dos dados</h2>
+        <div class="table-wrap"><table id="previewTable"></table></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
