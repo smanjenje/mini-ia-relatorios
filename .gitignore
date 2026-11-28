@@ -1,0 +1,4 @@
+node_modules/
+conversations/
+.env
+npm-debug.log*

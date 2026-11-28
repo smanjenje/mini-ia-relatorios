@@ -1,0 +1,35 @@
+{
+    "name": "mini-ia-chatbot-seuusuario",
+    "version": "1.0.0",
+    "description": "Mini IA para chatbot - Zero dependências",
+    "bin": {
+        "mini-ia": "./bin/cli.js"
+    },
+    "scripts": {
+    "start": "node bin/cli.js",
+    "web": "node bin/server.js",
+    "llm": "node bin/llm.js",
+    "build:css": "tailwindcss -i verbos/tailwind.input.css -o verbos/tailwind.css --minify",
+    "dev:css": "tailwindcss -i verbos/tailwind.input.css -o verbos/tailwind.css --watch",
+    "test": "node --test"
+    },
+    "keywords": [
+        "chatbot",
+        "ia",
+        "nlp",
+        "cli"
+    ],
+    "author": "Severino Victorino",
+    "license": "MIT",
+    "dependencies": {
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "express-rate-limit": "^7.4.0",
+        "helmet": "^7.1.0",
+        "socket.io": "^4.7.5"
+    },
+    "devDependencies": {
+        "supertest": "^7.0.0",
+        "tailwindcss": "^3.4.17"
+    }
+}
